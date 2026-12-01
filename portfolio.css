@@ -1,13 +1,13 @@
-*{
+* {
     margin: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     background-color: rgb(255, 239, 224);
 }
 
-nav{
+nav {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
@@ -15,27 +15,27 @@ nav{
     margin-left: -40px;
 }
 
-img{
-   width: 110px;
-   height: 110px;
-   border:#5E3216 outset 2px;
-   border-radius: 200px;
+.logo {
+    width: 110px;
+    height: 110px;
+    border: #5E3216 outset 2px;
+    border-radius: 200px;
 }
 
-.img-perfil{
+.img-perfil {
     width: 40px;
     height: 40px;
-    border:#5E3216 outset 0.1px;
+    border: #5E3216 outset 0.1px;
     border-radius: 50%;
     cursor: pointer;
 }
 
-a{
+a {
     text-decoration: none;
     color: black;
 }
 
-ul{
+ul {
     list-style: none;
     padding: 0px;
     display: flex;
@@ -45,19 +45,19 @@ ul{
     font-family: Arial, Helvetica, sans-serif;
 }
 
-p{
+.p-menu {
     font-size: 40px;
     font-family: 'Times New Roman', Times, serif;
     margin-top: -10px;
 }
 
-li{
+li {
     cursor: pointer;
     font-weight: bold;
     font-size: 20px;
 }
 
-.btn-sair{
+.btn-sair {
     background-color: #814820;
     border: 2px solid #814820;
     color: black;
@@ -67,7 +67,7 @@ li{
     font-weight: bold;
 }
 
-.btn-sair:hover{
+.btn-sair:hover {
     background-color: #5E3216;
     border: 2px solid #5E3216;
     color: black;
@@ -77,9 +77,192 @@ li{
     font-weight: bold;
 }
 
-header{
+header {
     background-color: rgb(255, 239, 224);
 }
-header:hover{
+
+header:hover {
     background-color: #E3AA56;
+}
+
+
+
+
+
+
+
+.comeco, main {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 120px 0 155px 120px;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.cargo {
+    font-size: 20px;
+    color: #E3AA56;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.info {
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.btn-dentro {
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+}
+
+
+.btn-project {
+    background-color: #E3AA56;
+    border: 2px solid #E3AA56;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    width: 181px;
+    height: 50px;
+}
+
+.btn-project:hover {
+    background-color: #ac8141;
+    border-color: #ac8141;
+}
+
+.btn-sobre {
+    background-color: #E3AA56;
+    border: 2px solid #E3AA56;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    width: 181px;
+    height: 50px;
+}
+
+.btn-sobre:hover {
+    background-color: #ac8141;
+    border-color: #ac8141;
+}
+
+.img-eu{
+    width: 400px;
+    height: 400px;
+    border-radius: 200px;
+    margin-right: 100px;
+}
+
+
+
+
+
+
+
+h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 64px;
+    font-weight: 700;
+    width: 17%;
+    text-decoration: underline #E3AA56;
+}
+
+main {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.sobre-texto {
+    width: 65%;
+    height: 20%;
+    font-size: 20px;
+    color: #828282;
+    background-color: #e2e2e2;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+
+
+
+
+
+.projetos-card {
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    display: flex;
+    padding: 170px 0 0 0;
+}
+
+.projeto-img {
+    width: 100%;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.projeto-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+article {
+    width: 520px;
+    height: 350px;
+    background-color: #e2e2e2;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px 50px;
+}
+
+h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 64px;
+    font-weight: 700;
+    width: 6%;
+    text-decoration: underline #E3AA56;
+}
+
+.btn-ver-projeto{
+    background-color: #E3AA56;
+    border: 2px solid #E3AA56;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    width: 182px;
+    height: 50px;
+}
+.btn-ver-projeto:hover {
+    background-color: #ac8141;
+    border-color: #ac8141;
 }

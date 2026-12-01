@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro e Listagem - Alunos</title>
     <link rel="stylesheet" href="alunos.css">
 </head>
+
 <body>
     <header>
         <nav>
@@ -50,27 +52,11 @@
                     </div>
                 </div>
 
-                <div class="area">
-                    <label for="area"><b>Área de atuação:</b></label>
-                    <div class="input-item">
-                        <i class="fa-regular fa-envelope"></i>
-                        <input type="text" id="area" placeholder="Insira a área de atuação...">
-                    </div>
-                </div>
-
                 <div class="tecnologias">
                     <label for="tecnologias"><b>Tecnologias:</b></label>
                     <div class="input-item">
                         <i class="fa-solid fa-phone"></i>
                         <input id="tecnologias" type="text" placeholder="Insira as tecnologias conhecidas...">
-                    </div>
-                </div>
-
-                <div class="habilidades">
-                    <label for="habilidades"><b>Habilidades:</b></label>
-                    <div>
-                        <i class="fa-solid fa-phone"></i>
-                        <textarea id="habilidades" rows="5" placeholder="Insira as habilidades do aluno..."></textarea>
                     </div>
                 </div>
 
@@ -96,9 +82,7 @@
         <thead>
             <th>Nome</th>
             <th>Sobre</th>
-            <th>Área</th>
             <th>Tecnologias</th>
-            <th>Habilidades</th>
             <th>Ferramentas</th>
             <th class="acoes2">Ações</th>
         </thead>
@@ -106,14 +90,11 @@
         <tbody>
             <tr>
                 <td>Lucas Henrique</td>
-                <td>Estudante de Engenharia de Software (5º semestre) em busca do 
-                    primeiro estágio, focado em resolver problemas lógicos e desenvolver 
+                <td>Estudante de Engenharia de Software (5º semestre) em busca do
+                    primeiro estágio, focado em resolver problemas lógicos e desenvolver
                     soluções práticas em equipe</td>
-                    <td>Desenvolvimento Back-end e Sistemas Desktop/Web.</td>
                 <td>C#, JavaScript, SQL, Python</td>
-                <td>Criação de APIs RESTful, bancos de dados relacionais, trabalho em equipe 
-                    comunicação clara</td>
-                    <td>Visual Studio, Visual Studio Code, Git</td>
+                <td>Visual Studio, Visual Studio Code, Git</td>
                 <td class="acoes">
                     <button class="editar">✏️</button>
                     <button class="excluir">🗑️</button>
@@ -122,11 +103,9 @@
 
             <tr>
                 <td>Mariana Costa</td>
-                <td>Estudante de Ciência da Computação (6º semestre) com perfil analítico, 
+                <td>Estudante de Ciência da Computação (6º semestre) com perfil analítico,
                     interessada em arquitetura de sistemas, automação e computação em nuvem</td>
-                <td>Desenvolvimento Back-end e Sistemas Desktop/Web.</td>
                 <td>C#, C++, Python, JavaScript e SQL</td>
-                <td>Integração de sistemas, estrutura de dados, resolução de problemas e proatividade</td>
                 <td>Visual Studio, Visual Studio Code, Git</td>
                 <td class="acoes">
                     <button class="editar">✏️</button>
@@ -136,4 +115,5 @@
         </tbody>
     </table>
 </body>
+
 </html>

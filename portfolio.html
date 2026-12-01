@@ -1,24 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio</title>
     <link rel="stylesheet" href="portfolio.css">
 </head>
+
 <body>
     <header>
         <nav>
             <ul>
-                <p><a href="menu.html">Menu</a></p>
+                <p class="p-menu"><a href="menu.html">Menu</a></p>
                 <li><a href="turmas.html">Turmas</a></li>
                 <li><a href="alunos.html">Alunos</a></li>
 
-                <img src="img/logo.png" alt="Logo">
+                <img src="img/logo.png" alt="Logo" class="logo">
 
                 <li><a href="projetos.html">Projetos</a></li>
                 <li style="text-decoration: underline rgb(80, 56, 45);"><a href="portfolio.html">Portfólio</a></li>
-                
+
             </ul>
 
             <div>
@@ -28,5 +30,108 @@
             <button class="btn-sair"><a href="index.html">SAIR</a></button>
         </nav>
     </header>
+
+
+
+
+    <section class="comeco">
+        <div class="info">
+            <p class="cargo">SYSTEMS DEVELOPER</p>
+            <h1>Isabella Léllis</h1>
+            <p class="sobre">Sou uma pessoa dedicada e determinada, gosto de aprender coisas novas e atualmente
+                sou estudante de desenvolvimento de sistemas.</p>
+
+            <div>
+                <button class="btn-project"><a href="#projects" class="btn-dentro">Projects ></a></button>
+                <button class="btn-sobre"><a href="#sobre" class="btn-dentro">Sobre mim ></a></button>
+            </div>
+        </div>
+
+        <div class="img-header">
+            <img src="img/fotoeu.jpeg" alt="Foto" class="img-eu">
+        </div>
+    </section>
+
+
+
+    <main id="sobre">
+        <h2>Sobre mim</h2>
+        <div class="sobre-texto">
+            <p class="sobre-mim">Texto sobre mim</p>
+        </div>
+    </main>
+
+
+
+
+
+    <section id="projetos" class="projetos-card">
+
+        <h3>Projetos</h3>
+
+        <div class="projetos-container">
+
+            <article class="projeto">
+                <div class="projeto-img"><img src="img/isfy.png" alt="Isfy"></div>
+
+                <h4>Isfy</h4>
+                <p class="projeto-descricao">Um projeto de interface visual inspirado em plataformas de streaming musical, desenvolvido 
+                    com HTML e CSS. Apresenta um layout moderno e organizado, com foco na experiência visual e na disposição dos elementos.</p>
+                <button class="btn-ver-projeto"><a href="https://isabellalellis16.github.io/Players-da-Isabella-L-llis/"
+                        class="btn-dentro">Ver projeto ></a></button>
+            </article>
+
+            <article class="projeto">
+                <div class="projeto-img"><img src="img/invisivel.png" alt="Invísivel"></div>
+
+                <h4>Invísivel</h4>
+                <p class="projeto-descricao">Projeto de um site literário desenvolvido em HTML e CSS, inspirado no livro As Vantagens de Ser Invisível, 
+                    com resenha, informações sobre a obra e seu autor, além de um trailer integrado ao layout.</p>
+                <button class="btn-ver-projeto"><a href="https://isabellalellis16.github.io/TemplateInvisivel/"
+                        class="btn-dentro">Ver projeto ></a></button>
+            </article>
+
+            <article class="projeto">
+                <div class="projeto-img"><img src="img/oficina_mecanica.png" alt="Oficina Mecânica"></div>
+
+                <h4>Oficina Mecânica</h4>
+                <p class="projeto-descricao">Projeto de interface web desenvolvido em HTML e CSS, composto por diversas telas, incluindo login, cadastro e 
+                    outras páginas de navegação, com foco na organização visual e na experiência do usuário.</p>
+                <button class="btn-ver-projeto"><a href="https://isabellalellis16.github.io/front/" class="btn-dentro">Ver
+                        projeto ></a></button>
+            </article>
+
+            <article class="projeto">
+                <div class="projeto-img"><img src="img/pokemon.png" alt="Pokémon"></div>
+
+                <h4>Pokémon</h4>
+                <p class="projeto-descricao">Projeto de interface visual inspirado no universo Pokémon, desenvolvido com HTML e CSS. Apresenta cards dos personagens e suas características, 
+                    com foco na organização visual e no design da página.</p>
+                <button class="btn-ver-projeto"><a href="https://isabellalellis16.github.io/Pok-mon/" class="btn-dentro">Ver
+                        projeto ></a></button>
+            </article>
+
+            <article class="projeto">
+                <div class="projeto-img"><img src="img/rpg.png" alt="RPG"></div>
+
+                <h4>RPG</h4>
+                <p class="projeto-descricao">Projeto de um sistema de personagem RPG desenvolvido em HTML, CSS e JavaScript, com funcionalidades de controle de vida,
+                     cura e evolução de nível, simulando a experiência de um jogo de aventura.</p>
+                <button class="btn-ver-projeto"><a href="https://isabellalellis16.github.io/personagemrpg/"
+                        class="btn-dentro">Ver projeto ></a></button>
+            </article>
+
+            <article class="projeto">
+                <div class="projeto-img"><img src="img/app_van_fretada.png" alt="App Van Fretada"></div>
+
+                <h4>App Van Fretada</h4>
+                <p class="projeto-descricao">Projeto de uma interface para gerenciamento de uma van fretada, desenvolvido com HTML e CSS. Com um formulário de cadastro e 
+                    confirmação de transporte, focado na organização visual e funcionalidade do layout.</p>
+                <button class="btn-ver-projeto"><a href="https://isabellalellis16.github.io/app-van-fretada/"
+                        class="btn-dentro">Ver projeto ></a></button>
+            </article>
+        </div>
+    </section>
 </body>
+
 </html>

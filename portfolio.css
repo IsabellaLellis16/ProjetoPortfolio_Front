@@ -448,6 +448,12 @@ h3 {
     line-height: 1.7;
 }
 
+.icons-projeto {
+    display: flex;
+    gap: 10px;
+    font-size: 30px;
+}
+
 .btn-ver-projeto {
     background-color: #E3AA56;
     border: 2px solid #E3AA56;

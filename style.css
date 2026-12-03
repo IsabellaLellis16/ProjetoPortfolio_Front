@@ -1,14 +1,14 @@
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-body{
+body {
     background-color: rgb(255, 239, 224);
 }
 
-img{
+img {
     height: 90vh;
     width: 80%;
     display: flex;
@@ -18,7 +18,7 @@ img{
     border-radius: 20px;
 }
 
-.fundo{
+.fundo {
     position: absolute;
     top: 5.3%;
     left: 52%;
@@ -28,8 +28,8 @@ img{
     border-radius: 20px;
 }
 
-h1{
-    padding:120px 0 40px 0;
+h1 {
+    padding: 120px 0 40px 0;
     font-family: 'Times New Roman', Times, serif;
     font-size: 60px;
     text-decoration: underline #5E3216;
@@ -37,7 +37,7 @@ h1{
     justify-content: center;
 }
 
-form{
+form {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -45,27 +45,27 @@ form{
     padding: 100px 0 0 0;
 }
 
-label{
+label {
     font-size: 25px;
 }
 
-.usuario{
+.usuario {
     padding: 0 0 25px 0;
 }
 
-fieldset{
+fieldset {
     margin-bottom: 50px;
     border: none;
 }
 
-section input{
-    padding: 8px; 
+section input {
+    padding: 8px;
     border-radius: 40px;
     cursor: pointer;
     width: 400px;
 }
 
-.btn-entrar{
+.btn-entrar {
     width: 430px;
     height: 40px;
     cursor: pointer;
@@ -78,7 +78,7 @@ section input{
     color: black;
 }
 
-.btn-entrar:hover{
+.btn-entrar:hover {
     background-color: #351E13;
     border-color: #351E13;
     cursor: pointer;
@@ -86,18 +86,168 @@ section input{
     color: black;
 }
 
-.input-item{
+.input-item {
     width: fit-content;
     border: 2px solid #351E13;
     padding: 8px;
     border-radius: 40px;
     background-color: #ffffff;
 }
-.input-item:focus-within{
-    border:  2px solid #351E13;
+
+.input-item:focus-within {
+    border: 2px solid #351E13;
 }
 
-input{
+input {
     border: none;
     outline: none;
+}
+
+
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    section {
+        position: relative;
+    }
+
+    img {
+        width: 90%;
+        height: 85vh;
+        object-fit: cover;
+        margin-top: 35px;
+    }
+
+    .fundo {
+        top: 5.3%;
+        left: 50%;
+        width: 45%;
+        height: 85vh;
+    }
+
+    h1 {
+        font-size: 42px;
+        padding: 100px 10px 30px;
+        text-align: center;
+    }
+
+    form {
+        padding-top: 65px;
+    }
+
+    label {
+        font-size: 20px;
+    }
+
+    fieldset {
+        width: 85%;
+        margin-bottom: 35px;
+    }
+
+    .input-item {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 8px 12px;
+    }
+
+    section input {
+        width: 100%;
+        min-width: 0;
+        font-size: 13px;
+    }
+
+    .btn-entrar {
+        width: 85%;
+        font-size: 18px;
+    }
+
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    section {
+        position: relative;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        border-radius: 0;
+        object-fit: cover;
+    }
+
+    .fundo {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 90%;
+        max-width: 420px;
+        height: auto;
+        min-height: 500px;
+        border-radius: 20px;
+        padding-bottom: 30px;
+    }
+
+    h1 {
+        font-size: 34px;
+        padding: 65px 10px 25px;
+        text-align: center;
+    }
+
+    form {
+        padding: 25px 0 0;
+    }
+
+    fieldset {
+        width: 85%;
+        margin-bottom: 30px;
+    }
+
+    label {
+        font-size: 18px;
+    }
+
+    .usuario {
+        padding-bottom: 25px;
+    }
+
+    .input-item {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 10px;
+    }
+
+    section input {
+        width: 100%;
+        min-width: 0;
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .input-item i {
+        font-size: 14px;
+    }
+
+    .btn-entrar {
+        width: 85%;
+        height: 42px;
+        font-size: 17px;
+    }
+
 }

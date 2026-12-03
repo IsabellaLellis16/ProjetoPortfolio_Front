@@ -1,63 +1,84 @@
-*{
+* {
     margin: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
+    background-color: rgb(255, 239, 224);
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
     background-color: rgb(255, 239, 224);
 }
 
-nav{
+header:hover {
+    background-color: #E3AA56;
+}
+
+nav {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
     padding: 12px;
     margin-left: -40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
 }
 
-img{
-   width: 110px;
-   height: 110px;
-   border:#5E3216 outset 2px;
-   border-radius: 200px;
-}
-
-.img-perfil{
-    width: 40px;
-    height: 40px;
-    border:#5E3216 outset 0.1px;
-    border-radius: 50%;
-    cursor: pointer;
-}
-
-a{
-    text-decoration: none;
-    color: black;
-}
-
-ul{
+ul {
     list-style: none;
-    padding: 0px;
+    padding: 0;
     display: flex;
     justify-content: space-around;
     align-items: center;
     width: 80%;
-    font-family: Arial, Helvetica, sans-serif;
 }
 
-p{
-    font-size: 40px;
-    font-family: 'Times New Roman', Times, serif;
-    margin-top: -10px;
-}
-
-li{
+li {
     cursor: pointer;
     font-weight: bold;
     font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
 }
 
-.btn-sair{
+.p-menu {
+    font-size: 40px;
+    margin-top: -10px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.pagina-atual a {
+    text-decoration: underline;
+    text-decoration-color: rgb(80, 56, 45);
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    border: #5E3216 outset 2px;
+    border-radius: 200px;
+}
+
+.img-perfil {
+    width: 40px;
+    height: 40px;
+    border: #5E3216 outset 0.1px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.btn-sair {
+    display: inline-block;
     background-color: #814820;
     border: 2px solid #814820;
     color: black;
@@ -65,34 +86,25 @@ li{
     border-radius: 8px;
     cursor: pointer;
     font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
 }
 
-.btn-sair:hover{
+.btn-sair:hover {
     background-color: #5E3216;
-    border: 2px solid #5E3216;
-    color: black;
-    padding: 8px 24px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: bold;
-}
-
-header{
-    background-color: rgb(255, 239, 224);
-}
-header:hover{
-    background-color: #E3AA56;
+    border-color: #5E3216;
 }
 
 
 /* Cadastro projeto */
-section{
+section {
     width: 100%;
     padding: 80px 0 0 0;
 }
 
-h2{
-    font-family: 'Times New Roman', Times, serif;
+h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
     font-size: 45px;
     text-decoration: underline #E3AA56;
     padding: 0 0 25px 0;
@@ -101,7 +113,7 @@ h2{
     align-items: center;
 }
 
-form{
+form {
     padding: 20px 0 50px 0;
     width: 55%;
     display: flex;
@@ -115,11 +127,13 @@ form{
     font-size: 22px;
 }
 
-.titulo, .descricao, .link{
+.titulo,
+.descricao,
+.link {
     padding: 0 0 20px 0;
 }
 
-fieldset{
+fieldset {
     margin-bottom: 50px;
     display: flex;
     flex-direction: column;
@@ -129,7 +143,7 @@ fieldset{
     width: 50%;
 }
 
-textarea{
+textarea {
     width: 100%;
     border: 2px solid gray;
     border-radius: 4px;
@@ -137,28 +151,30 @@ textarea{
     box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.267);
 }
 
-.btn-cadastro{
+.btn-cadastro {
     width: 27%;
     height: 40px;
     cursor: pointer;
     border: 2px solid #E3AA56;
     background-color: #E3AA56;
     border-radius: 6px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
 }
 
-.btn-cadastro:hover{
+.btn-cadastro:hover {
     background-color: #ac8141;
     border-color: #ac8141;
 }
 
-.input-item{
+.input-item {
     width: 100%;
     border: 2px solid gray;
     padding: 8px;
     border-radius: 12px;
 }
 
-input{
+input {
     border: none;
     outline: none;
     width: 100%;
@@ -166,17 +182,18 @@ input{
 
 
 
+/* Lista projeto */
 
-
-table{
+table {
     width: 95%;
     padding: 50px 0 150px 0;
     margin-right: auto;
     margin-left: auto;
 }
 
-h3{
-    font-family: 'Times New Roman', Times, serif;
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
     font-size: 45px;
     text-decoration: underline #E3AA56;
     padding: 130px 0 50px 0;
@@ -185,32 +202,33 @@ h3{
     align-items: center;
 }
 
-thead{
+thead {
     background-color: #E3AA56;
     height: 30px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
-td{
+td {
     height: 30px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     border: #8f8f8f31 0.5px solid;
     border-radius: 5px;
 }
 
-th{
+th {
     border-radius: 5px;
 }
 
-tbody{
+tbody {
     box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
     border-radius: 5px;
 }
 
 .acoes {
     display: flex;
-    gap: 5px;
+    gap: 3px;
     align-items: center;
+    padding: 16px 0 0 0;
 }
 
 .acoes button {
@@ -222,8 +240,198 @@ tbody{
     display: flex;
     justify-content: center;
     align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
 }
 
-.acoes2{
+.acoes2 {
     width: 0.5%;
+}
+
+
+
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    nav {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    ul {
+        width: 85%;
+    }
+
+    li {
+        font-size: 16px;
+    }
+
+    .p-menu {
+        font-size: 30px;
+    }
+
+    .logo {
+        width: 85px;
+        height: 85px;
+    }
+
+    section {
+        padding-top: 50px;
+    }
+
+    form {
+        width: 75%;
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 38px;
+    }
+
+    fieldset {
+        width: 70%;
+    }
+
+    .btn-cadastro {
+        width: 35%;
+    }
+
+    h3 {
+        font-size: 38px;
+        padding: 90px 0 40px;
+    }
+
+    table {
+        width: 100%;
+        min-width: 750px;
+    }
+
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin: 0;
+        padding: 15px 10px;
+    }
+
+    ul {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    li {
+        font-size: 14px;
+    }
+
+    .p-menu {
+        font-size: 25px;
+        margin: 0;
+    }
+
+    .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .img-perfil {
+        width: 32px;
+        height: 32px;
+    }
+
+    .btn-sair {
+        padding: 6px 18px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 35px 0 0;
+    }
+
+    form {
+        width: 92%;
+        padding: 20px 10px 30px;
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 27px;
+        padding-bottom: 15px;
+        text-align: center;
+    }
+
+    fieldset {
+        width: 90%;
+        padding: 25px 0 5px;
+        margin-bottom: 25px;
+    }
+
+    .titulo,
+    .descricao,
+    .link {
+        padding-bottom: 18px;
+    }
+
+    input {
+        font-size: 13px;
+    }
+
+    textarea {
+        font-size: 13px;
+    }
+
+    .input-item {
+        padding: 7px;
+    }
+
+    .btn-cadastro {
+        width: 55%;
+        height: 38px;
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 28px;
+        padding: 65px 0 30px;
+        text-align: center;
+    }
+
+    table {
+        width: 100%;
+        min-width: 700px;
+        padding: 20px 0 60px;
+    }
+
+    th,
+    td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    td a {
+        overflow-wrap: anywhere;
+    }
+
+    .acoes {
+        padding: 8px 0;
+        gap: 5px;
+    }
+
+    .acoes button {
+        width: 30px;
+        height: 28px;
+        font-size: 12px;
+    }
+
 }

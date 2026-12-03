@@ -142,9 +142,10 @@ h1 {
 
 .img-eu {
     width: 400px;
-    height: 400px;
+    height: 650px;
     border-radius: 200px;
     margin-right: 100px;
+    border: #5E3216 outset 2px;
 }
 
 .p-sobre {
@@ -153,8 +154,7 @@ h1 {
     line-height: 1.7;
 }
 
-.btn-projeto,
-.btn-sobre {
+.btn-projeto, .btn-sobre {
     background-color: #E3AA56;
     border: 2px solid #E3AA56;
     color: black;
@@ -194,16 +194,17 @@ h2 {
     margin-right: 100px;
     font-family: 'Playfair Display', serif;
     font-weight: 700;
+    margin-right: 140px;
 }
 
 .sobre-texto {
-    width: 65%;
-    height: 20%;
+    width: 80%;
     font-size: 20px;
     color: #828282;
     background-color: #e2e2e2;
     border-radius: 8px;
     padding: 10px;
+    margin-right: 100px;
 }
 
 .p-sobre-mim {
@@ -220,7 +221,7 @@ h2 {
     flex-direction: column;
     align-items: center;
     gap: 60px;
-    padding: 200px 0;
+    padding: 150px 0;
 }
 
 h3 {
@@ -573,7 +574,7 @@ h3 {
     }
 
     .certificados-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(0, 1fr);
         gap: 25px;
     }
 
@@ -591,7 +592,7 @@ h3 {
     }
 
     .tecnologias-container {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(0, 1fr);
         gap: 25px;
     }
 
@@ -619,7 +620,7 @@ h3 {
 
     .projetos-container {
         width: 95%;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(0, 1fr);
         gap: 25px;
     }
 
@@ -703,8 +704,7 @@ h3 {
         align-items: center;
     }
 
-    .btn-projeto,
-    .btn-sobre {
+    .btn-projeto, .btn-sobre {
         width: 190px;
     }
 
@@ -761,7 +761,7 @@ h3 {
     }
 
     .tecnologias-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(0, 1fr);
         gap: 22px 15px;
     }
 

@@ -127,9 +127,7 @@ form {
     font-size: 22px;
 }
 
-.titulo,
-.descricao,
-.link {
+.titulo, .descricao, .link {
     padding: 0 0 20px 0;
 }
 
@@ -377,9 +375,7 @@ tbody {
         margin-bottom: 25px;
     }
 
-    .titulo,
-    .descricao,
-    .link {
+    .titulo, .descricao, .link {
         padding-bottom: 18px;
     }
 
@@ -413,14 +409,9 @@ tbody {
         padding: 20px 0 60px;
     }
 
-    th,
-    td {
+    th, td {
         font-size: 12px;
         padding: 8px;
-    }
-
-    td a {
-        overflow-wrap: anywhere;
     }
 
     .acoes {

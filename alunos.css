@@ -128,12 +128,7 @@ form {
     font-size: 22px;
 }
 
-.nome,
-.sobre,
-.area,
-.tecnologias,
-.habilidades,
-.ferramentas {
+.nome, .sobre, .tecnologias, .ferramentas {
     padding: 0 0 20px 0;
 }
 
@@ -379,10 +374,7 @@ tbody {
         margin-bottom: 25px;
     }
 
-    .nome,
-    .sobre,
-    .tecnologias,
-    .ferramentas {
+    .nome, .sobre, .tecnologias, .ferramentas {
         padding-bottom: 18px;
     }
 
@@ -416,8 +408,7 @@ tbody {
         padding: 20px 0 60px;
     }
 
-    th,
-    td {
+    th, td {
         font-size: 12px;
         padding: 8px;
     }

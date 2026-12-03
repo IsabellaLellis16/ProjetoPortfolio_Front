@@ -128,9 +128,7 @@ form {
     font-size: 22px;
 }
 
-.nome,
-.periodo,
-.professor {
+.nome, .periodo, .professor {
     padding: 0 0 25px 0;
 }
 
@@ -378,9 +376,7 @@ tbody {
         margin-bottom: 25px;
     }
 
-    .nome,
-    .periodo,
-    .professor {
+    .nome, .periodo, .professor {
         padding-bottom: 18px;
     }
 
@@ -410,8 +406,7 @@ tbody {
         padding: 20px 0 60px;
     }
 
-    th,
-    td {
+    th, td {
         font-size: 13px;
         padding: 8px;
     }
